@@ -22,3 +22,29 @@ if (contactForm) {
     window.open(`https://wa.me/5521990338504?text=${encodeURIComponent(text)}`, '_blank');
   });
 }
+
+// Planilha de inscrições da Aula Planejamento 2027 (Google Apps Script Web App).
+// Troque pela URL real assim que o deploy do Apps Script estiver pronto.
+const PLANEJAMENTO_SHEET_URL = 'COLE_AQUI_A_URL_DO_APPS_SCRIPT';
+
+const planejamentoForm = document.getElementById('planejamentoForm');
+if (planejamentoForm) {
+  planejamentoForm.addEventListener('submit', function (e) {
+    e.preventDefault();
+    const nome = document.getElementById('nomeEvento').value.trim();
+    const whatsapp = document.getElementById('whatsappEvento').value.trim();
+    const area = document.getElementById('areaEvento').value;
+
+    if (PLANEJAMENTO_SHEET_URL.startsWith('http')) {
+      fetch(PLANEJAMENTO_SHEET_URL, {
+        method: 'POST',
+        mode: 'no-cors',
+        headers: { 'Content-Type': 'text/plain' },
+        body: JSON.stringify({ nome, whatsapp, area }),
+      }).catch(() => {});
+    }
+
+    const text = `Olá, Vie! Quero garantir minha vaga na Aula de Planejamento 2027. Nome: ${nome}. Área de atuação: ${area}. Meu WhatsApp: ${whatsapp}.`;
+    window.open(`https://wa.me/5521990338504?text=${encodeURIComponent(text)}`, '_blank');
+  });
+}

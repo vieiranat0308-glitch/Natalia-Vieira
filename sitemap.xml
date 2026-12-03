@@ -2,67 +2,79 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.viecompany.com.br/</loc>
-    <lastmod>2026-10-22</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://www.viecompany.com.br/consultoria-editorial.html</loc>
-    <lastmod>2026-10-22</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.viecompany.com.br/gestao-comercial-performance.html</loc>
-    <lastmod>2026-10-22</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.viecompany.com.br/producao-audiovisual.html</loc>
-    <lastmod>2026-10-22</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.viecompany.com.br/criacao-de-marca.html</loc>
-    <lastmod>2026-10-22</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.viecompany.com.br/blog.html</loc>
-    <lastmod>2026-10-22</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://www.viecompany.com.br/servicos.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.viecompany.com.br/faq.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.viecompany.com.br/entre-consultorios.html</loc>
-    <lastmod>2026-10-22</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.viecompany.com.br/blog-como-atrair-pacientes-ideais.html</loc>
-    <lastmod>2026-10-22</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.viecompany.com.br/blog-consultoria-editorial-para-medicos.html</loc>
-    <lastmod>2026-10-22</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.viecompany.com.br/blog-personal-branding-para-dentistas.html</loc>
-    <lastmod>2026-10-22</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.viecompany.com.br/blog-black-friday-para-clinicas-e-consultorios.html</loc>
-    <lastmod>2026-10-22</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
